@@ -1,0 +1,1 @@
+This is a command in between fights and during them.  At any time in the game, you can type in 'use' and it will give you a list of items that you can use, then have you type in the item you want to use.  Look at items for more info.
