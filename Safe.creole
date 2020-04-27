@@ -1,4 +1,7 @@
-While you're playing the game, you will be asked what you would like to do while you're safe.  There are multiple commands in this area; they are: Show [[https://github.com/rodlewis360/Dungeon-Life/wiki/Show|Show]], 
-Use : [[https://github.com/rodlewis360/Dungeon-Life/wiki/Use|Use]],
-and Leave : [[https://github.com/rodlewis360/Dungeon-Life/wiki/Leave|Leave]]
+While you're playing the game, you will be asked what you would like to do while you're safe.  There are multiple commands in this area; they are: 
+
+* Show [[https://github.com/rodlewis360/Dungeon-Life/wiki/Show|Show]]
+* Use  [[https://github.com/rodlewis360/Dungeon-Life/wiki/Use|Use]],
+* Leave : [[https://github.com/rodlewis360/Dungeon-Life/wiki/Leave|Leave]]
+
 Click on the links to follow.
